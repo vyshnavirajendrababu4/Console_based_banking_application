@@ -1,0 +1,14 @@
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\bin\Debug\net9.0\Sql\CreateTable.sql
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\bin\Debug\net9.0\McbaBankingClassLibrary.deps.json
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\bin\Debug\net9.0\McbaBankingClassLibrary.dll
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\bin\Debug\net9.0\McbaBankingClassLibrary.pdb
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.csproj.AssemblyReference.cache
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.AssemblyInfoInputs.cache
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.AssemblyInfo.cs
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.csproj.CoreCompileInputs.cache
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.sourcelink.json
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.dll
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\refint\McbaBankingClassLibrary.dll
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\McbaBankingClassLibrary.pdb
+D:\RMIT\2025 Semester 2\Web Development Technologies\GIT\Assignment 1\5\s4116079-s4106346-a1\McbaBankingClassLibrary\obj\Debug\net9.0\ref\McbaBankingClassLibrary.dll
